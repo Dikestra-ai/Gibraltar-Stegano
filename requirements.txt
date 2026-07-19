@@ -1,0 +1,9 @@
+# This file lists external dependencies found in the project.
+# Note: Some listed packages might be indirect dependencies or not required for installation.
+# Please review and modify this list as needed before using it to install packages.
+
+PyWavelets==1.7.0
+matplotlib==3.9.2
+numpy==2.1.2
+pillow==10.4.0
+scikit-image==0.24.0
